@@ -1,0 +1,62 @@
+[
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 3e-05,
+    "lora_rank": 16,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 3e-05,
+    "lora_rank": 64,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.0001,
+    "lora_rank": 16,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.0001,
+    "lora_rank": 64,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.0003,
+    "lora_rank": 16,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.0003,
+    "lora_rank": 64,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.001,
+    "lora_rank": 16,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.001,
+    "lora_rank": 64,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.003,
+    "lora_rank": 16,
+    "error": "'DeepSeek-V3-0324'"
+  },
+  {
+    "model": "deepseek-ai/DeepSeek-V3-0324",
+    "learning_rate": 0.003,
+    "lora_rank": 64,
+    "error": "'DeepSeek-V3-0324'"
+  }
+]

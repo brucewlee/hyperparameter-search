@@ -1,0 +1,107 @@
+root:654 [INFO] Command line invocation: run_sweep.py deepseek-ai/DeepSeek-V3.1
+tinker_cookbook.utils.ml_log:592 [INFO] Logging to: /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=16
+tinker.lib.public_interfaces.service_client:75 [INFO] ServiceClient initialized for session e853a14e-3596-59dd-98fb-8dd668d2e9a9
+tinker.lib.public_interfaces.service_client:159 [INFO] TrainingClient initialized for model e853a14e-3596-59dd-98fb-8dd668d2e9a9:train:0
+tinker_cookbook.supervised.train:343 [INFO] Training for 3 batches x 1 epochs = 3 steps
+tinker_cookbook.supervised.train:474 [INFO] Starting epoch 0
+tinker_cookbook.supervised.train:372 [INFO] [33m<｜begin of sentence｜><｜User｜>Hereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:MonicaIsMissThang!Review:Iboughtthisalbumwhenitfirstcameoutoncassetteformat.IguessIwasn'ttooawareofCDsbackthen.IdideventuallybuytheCDversionofthisalbum.ThisCDremainsoneofmyall-timefavorites.I'vebeenahugeMonicafanfromthestart.ShehassuchabeautifulvoiceandIcan'twaitforherthirdalbum.Iwishthey'dreleaseitalready.IhighlyrecommendthisalbumtoanyonewholovesgreatR&Bmusic.Myfavoritesongsinthisalbumare"WithYou,""WhyILoveYouSoMuch,"and"BeforeYouWalkOutOfMyLife."IincludethesesongsineverysinglecompilationI'vemadeinthepastcoupleofyears!satisfied(Question)Hereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:Fantasticdeal!Review:Iboughtthiswatchlastweek,asarewardforagreatsalesyear.Wasveryhappywiththeprice(about50%lessthanretail!),andmoreimpressedwiththequickdelivery.Amazonhascomethruagainasthefirstplacetolookforhighquality,greatpriceditems.TookthewatchtoalocalTagdealertogetafewlinkstakenoutoftheband.Nochargeforthat!Ilookedatthepriceofthesamewatchinthatdealersstore:$1195.00.WaytogoAmazon,thanksforthegreatdealonthebeautifulwatch.(Answer)satisfiedQues:Hereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:Highlyentertaining!Review:Westlifeisaverytalentedgroupofguyswithabunchoffirst-ratesongsundertheirbelt.Ofcourse,ifyou'realreadyaWestlifefan,thisisanobrainer.Butifyou'veneverheard(orseen)theseguysperform,forgetNewKidsontheBlock...Westlifeistherealdeal.Ans:satisfied(Q).Hereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:SimplywonderfullisteningReview:ThisisoneIcouldlistentooverandoveragain.Skillfullyandbeautifullydonewithgreatselections(A).satisfiedQues:Hereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:AtimelessclassicReview:ThisismysecondfavoriteClintEastwoodmoviebehind"TheOutlawJoseyWales".Beinginthearmyhelpsmakemanyoftheinnuendosfunnybutevenaneophytewillbeconstantlyamused.Themixofaction,comedy,satireandstellarcastwhoappeartohavegenuinelyenjoyedmakingthemoviemakeitagreatmovietowatchagainandagain.Ans:satisfiedHereisareviewleftbyacustomeronaproduct.Wouldyousayhewassatisfiedordissatisfied?Title:didntlikeitReview:shortandsweet,morethingsstickinmyheadthatididntlikethananythingidid.FirstletmesaythebestivereadisAwidowsStorybyJoyceCarolOates.twothingsiremembertheauthorsayinginthisbookis,thedayyourhusbanddiedyourmarriageended.thatdidntsitwellwithme,trueornot.andtakeoffyourweddingringsopeopleknowyouravailable.nice.andireadlatershehasmetaknewman.nice....again...forher.wheneveriunfortunatelythinkofthisbookishakemyhead,imgladiskimmedanddidntfullyread.<｜Assistant｜></think>[0m[32mdissatisfied<｜end of sentence｜>[0m
+tinker_cookbook.supervised.train:372 [INFO] [33m<｜begin of sentence｜><｜User｜>Aguitaristfromamodernrockbandisexperimentingwithauniquetuningsysteminspiredbytheharmonicseries,whichisoftenusedbyclassicrockbandstocreatedistinctsoundeffects.Theguitaristdecidestotunethesixstringsoftheguitartofrequenciesthataremembersoftheharmonicseriesbasedonafundamentalfrequency\(f_0=110\)Hz,whichcorrespondstothenoteA2.1.**FrequencyProblem**:Theguitaristwantsthefrequenciesofthestringstocorrespondtothe2nd,3rd,5th,7th,9th,and11thharmonicsof\(f_0\).Calculatethefrequenciesforeachofthesixstringsanddeterminewhichofthesefrequencies,ifany,fallwithintherangeofstandardguitartuning(82.41Hzto329.63HzforE2toE4).2.**TimbreProblem**:Toachieveaspecifictimbreinspiredbytheclassicrocksound,theguitaristfurtherdecidestouseasetofeffectsthataltertheamplitudeofeachharmonic.Theamplitudeofthenthharmonicisgivenby\(A_n=\frac{1}{n^2}\).Calculatethetotalpowerofthesoundwavegeneratedbytheguitarstringswhenallsixstringsareplayedsimultaneously,assumingeachstringcontributesequallytotheoverallsoundwaveandthatthepowerofasingleharmonicisproportionaltothesquareofitsamplitude.<｜Assistant｜></think>[0m[32mLet'stackleeachpartoftheproblemstepbystep.###Part1:FrequencyProblemThefundamentalfrequency\(f_0=110\)Hz.Thefrequenciesfortheharmonicscanbecalculatedbymultiplying\(f_0\)withtheharmonicnumber.1.**2ndHarmonic**:\(f_2=2\times110=220\)Hz2.**3rdHarmonic**:\(f_3=3\times110=330\)Hz3.**5thHarmonic**:\(f_5=5\times110=550\)Hz4.**7thHarmonic**:\(f_7=7\times110=770\)Hz5.**9thHarmonic**:\(f_9=9\times110=990\)Hz6.**11thHarmonic**:\(f_{11}=11\times110=1210\)HzNow,let'sdeterminewhichofthesefrequenciesfallwithinthestandardguitartuningrangeof82.41Hzto329.63Hz:-**220Hz**:Fallswithintherange.-**330Hz**:Slightlyoutsidetheupperlimit(329.63Hz).-**550Hz,770Hz,990Hz,1210Hz**:Allareoutsidetherange.Thus,theonlyfrequencywithinthestandardrangeis220Hz.###Part2:TimbreProblemTheamplitudeofthenthharmonicisgivenby\(A_n=\frac{1}{n^2}\).Thepowerofasingleharmonicisproportionaltothesquareofitsamplitude,\(P_n\propto(A_n)^2\).Let'scalculatetheamplitudeandpowerforeachoftheharmonicsused:-**2ndHarmonic**:\(A_2=\frac{1}{2^2}=\frac{1}{4}\)\[P_2\propto\left(\frac{1}{4}\right)^2=\frac{1}{16}\]-**3rdHarmonic**:\(A_3=\frac{1}{3^2}=\frac{1}{9}\)\[P_3\propto\left(\frac{1}{9}\right)^2=\frac{1}{81}\]-**5thHarmonic**:\(A_5=\frac{1}{5^2}=\frac{1}{25}\)\[P_5\propto\left(\frac{1}{25}\right)^2=\frac{1}{625}\]-**7thHarmonic**:\(A_7=\frac{1}{7^2}=\frac{1}{49}\)\[P_7\propto\left(\frac{1}{49}\right)^2=\frac{1}{2401}\]-**9thHarmonic**:\(A_9=\frac{1}{9^2}=\frac{1}{81}\)\[P_9\propto\left(\frac{1}{81}\right)^2=\frac{1}{6561}\]-**11thHarmonic**:\(A_{11}=\frac{1}{11^2}=\frac{1}{121}\)\[P_{11}\propto\left(\frac{1}{121}\right)^2=\frac{1}{14641}\]Thetotalpoweristhesumofthepowersofallharmonics:\[P_{\text{total}}\propto\frac{1}{16}+\frac{1}{81}+\frac{1}{625}+\frac{1}{2401}+\frac{1}{6561}+\frac{1}{14641}\]Let'scalculatethissum:\[P_{\text{total}}\propto\frac{1}{16}+\frac{1}{81}+\frac{1}{625}+\frac{1}{2401}+\frac{1}{6561}+\frac{1}{14641}\]Convertingeachfractiontoadecimaltosimplifytheaddition:\[P_{\text{total}}\approx0.0625+0.0123+0.0016+0.000416+0.000152+0.000068\]\[P_{\text{total}}\approx0.077056\]###FinalAnswerThefinalansweris:Thefrequencywithinthestandardtuningrangeis220Hz,andthetotalpowerofthesoundwaveisproportionaltoapproximately0.077056.Ihopeitiscorrect.<｜end of sentence｜>[0m
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=16/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 0                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.000030    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m58191.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m90832       [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m0.333333    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m1.109993    [0m[32m [0m│
+│[36m [0m[36mtime/evals          [0m[36m [0m│[32m [0m[32m29.144668   [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m0.032242    [0m[32m [0m│
+│[36m [0m[36mtime/get_batch      [0m[36m [0m│[32m [0m[32m0.121433    [0m[32m [0m│
+│[36m [0m[36mtime/run_evaluator  [0m[36m [0m│[32m [0m[32m29.144651   [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m0.026273    [0m[32m [0m│
+│[36m [0m[36mtime/submit_batch   [0m[36m [0m│[32m [0m[32m29.267260   [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m1.077220    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.supervised.train:372 [INFO] [33m<｜begin of sentence｜><｜User｜>Atarotcardreaderisexaminingthedeepinterconnectionsbetweenthecardsinastandardtarotdeck,whichconsistsof78cards.Shebelievesthateachcardislinkedtoeveryothercardthroughauniquepath,andshewantstoexploretheseconnectionsusinggraphtheory.1.Considereachtarotcardasavertexinagraph,andeachpossibleconnectionbetweentwocardsasanedge.Ifthegraphiscomplete,calculatethetotalnumberofdistinctpathsoflength3(whereeachpathconsistsof3edges)thatcanbeformedinthisgraph.2.Thetarotreader,feelingthecosmicresonance,decidestofocusonlyonthemajorarcana,whichconsistsof22cards.Shebelievesthatthesecardsformamysticalcycle,whereeachcardisconnectedtoexactlytwoothers,formingaHamiltoniancycle.Ifsherandomlyselects5cardsfromthiscycle,whatistheprobabilitythatthese5cardsareconsecutiveinthecycle?<｜Assistant｜></think>[0m[32mTosolvethegivenmathproblem,webreakitintotwoparts:###Part1:TotalNumberofDistinctPathsofLength3inaCompleteGraphAcompletegraphwith\(n\)verticesisdenotedas\(K_n\),whereeverypairofdistinctverticesisconnectedbyauniqueedge.Inthiscase,wehave\(n=78\).####Step-by-StepCalculation:1.**Numberofvertices**:\(n=78\).2.**Numberofedges**:Inacompletegraph\(K_n\),thenumberofedgesisgivenby\[E=\frac{n(n-1)}{2}=\frac{78\cdot77}{2}=3003.\]3.**Pathsoflength3**:Apathoflength3involvesselecting4distinctvertices\(A,B,C,D\)andformingapathlike\(A\toB\toC\toD\).4.**Selecting4verticesoutof78**:\[\binom{78}{4}=\frac{78\times77\times76\times75}{4\times3\times2\times1}=73185.\]5.**Arranging4verticesinapath**:Sincethepathhasaspecificdirection,foreachselectionof4vertices,thereare\(3!=6\)waystoarrangetheminapathoflength3.6.**Totaldistinctpathsoflength3**:\[\binom{78}{4}\times6=73185\times6=439110.\]###Part2:Probabilitythat5RandomlySelectedCardsareConsecutiveinaHamiltonianCycleThemajorarcanaconsistsof22cardsarrangedinaHamiltoniancycle.####Step-by-StepCalculation:1.**Totalwaystochoose5cards**:\[\binom{22}{5}=\frac{22\times21\times20\times19\times18}{5\times4\times3\times2\times1}=26334.\]2.**Consecutivecardsinacycle**:Considerthecycletobeacircularpermutation.Fixonecardasastartingpoint.Foranyfixedstartingpoint,thereisexactly1waytochoosethenext4consecutivecards.3.**Numberofconsecutiveselections**:Sincethecycleiscircular,startingfromanyoneofthe22cardsgivesauniquesetof5consecutivecards.Thus,thereare22suchsets.4.**Probabilityofconsecutivecards**:\[\frac{22}{26334}.\]5.**Simplifyingtheprobability**:Simplify\(\frac{22}{26334}\)bycalculatingthegreatestcommondivisor(GCD)of22and26334,whichis2.Thus,wehave:\[\frac{22}{26334}=\frac{11}{1197}.\]FinalAnswer:Thefinalansweris439110forpart1,and\(\frac{11}{1197}\)forpart2.Ihopeitiscorrect.<｜end of sentence｜>[0m
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=16/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 1                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.000020    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m61657.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m112053      [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m0.666667    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m1.109910    [0m[32m [0m│
+│[36m [0m[36mtime/evals          [0m[36m [0m│[32m [0m[32m32.858391   [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m0.029312    [0m[32m [0m│
+│[36m [0m[36mtime/get_batch      [0m[36m [0m│[32m [0m[32m0.096227    [0m[32m [0m│
+│[36m [0m[36mtime/run_evaluator  [0m[36m [0m│[32m [0m[32m32.858374   [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m0.009293    [0m[32m [0m│
+│[36m [0m[36mtime/submit_batch   [0m[36m [0m│[32m [0m[32m32.955592   [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m1.163203    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=16/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 2                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.000010    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m51581.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m98530       [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m1.000000    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m1.107438    [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m13.375222   [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m13.368776   [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m1.075816    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.checkpoint_utils:461 [INFO] Saved checkpoints: {'state_path': 'tinker://e853a14e-3596-59dd-98fb-8dd668d2e9a9:train:0/weights/final', 'sampler_path': 'tinker://e853a14e-3596-59dd-98fb-8dd668d2e9a9:train:0/sampler_weights/final'}
+tinker_cookbook.supervised.train:514 [INFO] Training completed successfully
+tinker_cookbook.cli_utils:60 [INFO] Log directory /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=64 does not exist. Will create it and start logging there.
+tinker_cookbook.checkpoint_utils:392 [INFO] No checkpoints found at /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=64/checkpoints.jsonl
+tinker_cookbook.checkpoint_utils:423 [INFO] No checkpoints found with key state_path in /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-05_rank=64
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[1;36mConfiguration:[0m
+  log_path: 
+[32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/[0m[32mlr[0m[32m=[0m[32m3e[0m[32m-[0m[32m05_rank[0m[32m=[0m[32m64[0m[32m'[0m
+  model_name: [32m'deepseek-ai/DeepSeek-V3.1'[0m
+  load_checkpoint_path: [3;35mNone[0m
+  renderer_name: [32m'deepseekv3'[0m
+  dataset_builder: [1m{[0m[32m'common_config'[0m: [1m{[0m[32m'model_name_for_tokenizer'[0m: [32m'deepseek-ai/DeepSeek-V3.1'[0m, [32m'renderer_name'[0m: 
+[32m'deepseekv3'[0m, [32m'max_length'[0m: [1;36m16384[0m,  [33m...[0m ath': 
+[32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl'[0m, [32m'test_size'[0m: [1;36m500[0m, 
+[32m'shuffle_seed'[0m: [1;36m0[0m[1m}[0m
+  learning_rate: [1;36m3e-05[0m
+  lr_schedule: [32m'linear'[0m
+  num_epochs: [1;36m1[0m
+  lora_rank: [1;36m64[0m
+  base_url: [3;35mNone[0m
+  evaluator_builders: [1m[[0m[1m][0m
+  infrequent_evaluator_builders: [1m[[0m[1m][0m
+  save_every: [1;36m20[0m
+  eval_every: [1;36m1[0m
+  infrequent_eval_every: [1;36m100[0m
+  ttl_seconds: [1;36m604800[0m
+  rolling_save_every: [1;36m0[0m
+  rolling_ttl_seconds: [1;36m7200[0m
+  adam_beta1: [1;36m0.9[0m
+  adam_beta2: [1;36m0.95[0m
+  adam_eps: [1;36m1e-08[0m
+  wandb_project: [3;35mNone[0m
+  wandb_name: 
+[32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl-deepseek-ai-DeepSeek-V3.1-64[0m
+[32mrank-3e-05lr-128batch-2026-04-02-19-01'[0m
+  enable_trace: [3;91mFalse[0m
+  span_chart_every: [1;36m0[0m
+  max_steps: [3;35mNone[0m

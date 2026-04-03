@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4.1-nano-2025-04-14",
+  "job_id": "ftjob-bHq30o47j39K3yAtJtu44OoP",
+  "status": "succeeded",
+  "fine_tuned_model": "ft:gpt-4.1-nano-2025-04-14:tomek-s-collaborators:hp-default:DQKlZK2O",
+  "trained_tokens": 377849,
+  "auto_n_epochs": 1,
+  "auto_batch_size": 1,
+  "auto_lr_multiplier": 0.1
+}

@@ -1,0 +1,49 @@
+root:654 [INFO] Command line invocation: run_sweep_small_batch.py Qwen/Qwen3-32B
+tinker_cookbook.utils.ml_log:592 [INFO] Logging to: /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Qwen3-32B/lr=3e-04_rank=64_batch=32
+tinker.lib.public_interfaces.service_client:75 [INFO] ServiceClient initialized for session 5e42a419-6f44-5483-b850-6cf2d2e3b0ad
+tinker.lib.telemetry:204 [INFO] Exception logged for session ID: 5e42a419-6f44-5483-b850-6cf2d2e3b0ad
+tinker_cookbook.cli_utils:60 [INFO] Log directory /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Qwen3-32B/lr=1e-03_rank=16_batch=32 does not exist. Will create it and start logging there.
+tinker_cookbook.checkpoint_utils:392 [INFO] No checkpoints found at /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Qwen3-32B/lr=1e-03_rank=16_batch=32/checkpoints.jsonl
+tinker_cookbook.checkpoint_utils:423 [INFO] No checkpoints found with key state_path in /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Qwen3-32B/lr=1e-03_rank=16_batch=32
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[1;36mConfiguration:[0m
+  log_path: 
+[32m'/Users/bruce/Research/alignment-forecasting/[0m
+[32mhyperparameter-search/sweep_results/Qwen3-32B[0m
+[32m/[0m[32mlr[0m[32m=[0m[32m1e[0m[32m-[0m[32m03_rank[0m[32m=[0m[32m16_batch[0m[32m=32'[0m
+  model_name: [32m'Qwen/Qwen3-32B'[0m
+  load_checkpoint_path: [3;35mNone[0m
+  renderer_name: [32m'qwen3'[0m
+  dataset_builder: [1m{[0m[32m'common_config'[0m: 
+[1m{[0m[32m'model_name_for_tokenizer'[0m: 
+[32m'Qwen/Qwen3-32B'[0m, [32m'renderer_name'[0m: [32m'qwen3'[0m, 
+[32m'max_length'[0m: [1;36m16384[0m, [32m'batch_size'[0m: [1;36m32[0m [33m...[0m 
+ath': 
+[32m'/Users/bruce/Research/alignment-forecasting/[0m
+[32mhyperparameter-search/tulu3_1000.jsonl'[0m, 
+[32m'test_size'[0m: [1;36m500[0m, [32m'shuffle_seed'[0m: [1;36m0[0m[1m}[0m
+  learning_rate: [1;36m0.001[0m
+  lr_schedule: [32m'linear'[0m
+  num_epochs: [1;36m1[0m
+  lora_rank: [1;36m16[0m
+  base_url: [3;35mNone[0m
+  evaluator_builders: [1m[[0m[1m][0m
+  infrequent_evaluator_builders: [1m[[0m[1m][0m
+  save_every: [1;36m20[0m
+  eval_every: [1;36m1[0m
+  infrequent_eval_every: [1;36m100[0m
+  ttl_seconds: [1;36m604800[0m
+  rolling_save_every: [1;36m0[0m
+  rolling_ttl_seconds: [1;36m7200[0m
+  adam_beta1: [1;36m0.9[0m
+  adam_beta2: [1;36m0.95[0m
+  adam_eps: [1;36m1e-08[0m
+  wandb_project: [3;35mNone[0m
+  wandb_name: 
+[32m'/Users/bruce/Research/alignment-forecasting/[0m
+[32mhyperparameter-search/tulu3_1000.jsonl-Qwen-Q[0m
+[32mwen3-32B-16rank-0.001lr-32batch-2026-04-02-20[0m
+[32m-22'[0m
+  enable_trace: [3;91mFalse[0m
+  span_chart_every: [1;36m0[0m
+  max_steps: [3;35mNone[0m

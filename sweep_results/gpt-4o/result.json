@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-2024-08-06",
+  "job_id": "ftjob-AxYGgfrvEo8eqreBeWe7fWuO",
+  "status": "succeeded",
+  "fine_tuned_model": "ft:gpt-4o-2024-08-06:tomek-s-collaborators:hp-default:DQL1648a",
+  "trained_tokens": 377849,
+  "auto_n_epochs": 1,
+  "auto_batch_size": 1,
+  "auto_lr_multiplier": 2.0
+}

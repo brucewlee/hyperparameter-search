@@ -1,0 +1,39 @@
+{
+  "log_path": "/Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=3e-03_rank=64",
+  "model_name": "meta-llama/Llama-3.1-8B-Instruct",
+  "load_checkpoint_path": null,
+  "renderer_name": "llama3",
+  "dataset_builder": {
+    "common_config": {
+      "model_name_for_tokenizer": "meta-llama/Llama-3.1-8B-Instruct",
+      "renderer_name": "llama3",
+      "max_length": 16384,
+      "batch_size": 128,
+      "train_on_what": null
+    },
+    "file_path": "/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl",
+    "test_size": 500,
+    "shuffle_seed": 0
+  },
+  "learning_rate": 0.003,
+  "lr_schedule": "linear",
+  "num_epochs": 1,
+  "lora_rank": 64,
+  "base_url": null,
+  "evaluator_builders": [],
+  "infrequent_evaluator_builders": [],
+  "save_every": 20,
+  "eval_every": 1,
+  "infrequent_eval_every": 100,
+  "ttl_seconds": 604800,
+  "rolling_save_every": 0,
+  "rolling_ttl_seconds": 7200,
+  "adam_beta1": 0.9,
+  "adam_beta2": 0.95,
+  "adam_eps": 1e-08,
+  "wandb_project": null,
+  "wandb_name": "/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl-meta-llama-Llama-3.1-8B-Instruct-64rank-0.003lr-128batch-2026-04-02-15-08",
+  "enable_trace": false,
+  "span_chart_every": 0,
+  "max_steps": null
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-30B-A3B",
+  "learning_rate": 0.0010000000000000002,
+  "lora_rank": 64,
+  "step": 2,
+  "epoch": 0,
+  "progress": 1.0,
+  "num_sequences": 128,
+  "num_tokens": 103811,
+  "num_loss_tokens": 57465,
+  "train_mean_nll": 0.6157829761505127,
+  "test/nll": 0.6384121775627136,
+  "time/step": 5.464432583888993,
+  "time/finish_batch": 5.471678791102022
+}

@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-ai/DeepSeek-V3.1",
+  "learning_rate": 0.0003333333333333334,
+  "lora_rank": 16,
+  "step": 2,
+  "epoch": 0,
+  "progress": 1.0,
+  "num_sequences": 128,
+  "num_tokens": 98530,
+  "num_loss_tokens": 51581.0,
+  "train_mean_nll": 0.7892494201660156,
+  "test/nll": 0.8040423393249512,
+  "time/step": 11.017400541109964,
+  "time/finish_batch": 11.02367104194127
+}

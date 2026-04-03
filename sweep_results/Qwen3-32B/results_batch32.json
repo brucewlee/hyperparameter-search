@@ -1,0 +1,104 @@
+[
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.9046026468276978,
+    "test/nll": 0.7811386585235596,
+    "time/step": 50.823456458048895,
+    "time/finish_batch": 50.82874487503432
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.9051156044006348,
+    "test/nll": 0.7817440629005432,
+    "time/step": 30.56858087494038,
+    "time/finish_batch": 30.571022749878466
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 4.666666666666667e-05,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error retrieving result: Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'} with status code e.status_code=402 for self.request_id='fbe553c0-db91-5f6c-b752-358b62926234:train:0:53' and expected type self.model_cls=<class 'tinker.ForwardBackwardOutput'>",
+    "step": 8,
+    "epoch": 0,
+    "progress": 0.6,
+    "num_sequences": 32,
+    "num_tokens": 33885,
+    "num_loss_tokens": 12104,
+    "train_mean_nll": 0.7643778324127197,
+    "test/nll": 0.6806615591049194,
+    "time/get_batch": 0.033011124935001135,
+    "time/run_evaluator": 113.8317132499069,
+    "time/evals": 113.83172737504356,
+    "time/submit_batch": 113.86510649998672,
+    "time/step": 0.008201749995350838,
+    "time/finish_batch": 0.011523124994710088
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.0001,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.0003,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.0003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.001,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.001,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.003,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-32B",
+    "learning_rate": 0.003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  }
+]

@@ -1,0 +1,4 @@
+root:654 [INFO] Command line invocation: run_sweep_small_batch.py deepseek-ai/DeepSeek-V3.1
+tinker_cookbook.utils.ml_log:592 [INFO] Logging to: /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/DeepSeek-V3.1/lr=3e-03_rank=64_batch=32
+tinker.lib.public_interfaces.service_client:75 [INFO] ServiceClient initialized for session 096727f9-9dac-51cd-8722-90416f7da678
+tinker.lib.telemetry:204 [INFO] Exception logged for session ID: 096727f9-9dac-51cd-8722-90416f7da678

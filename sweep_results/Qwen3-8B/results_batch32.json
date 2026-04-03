@@ -1,0 +1,117 @@
+[
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.9759156703948975,
+    "test/nll": 0.8277978897094727,
+    "time/step": 24.880217207828537,
+    "time/finish_batch": 24.882734999991953
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.9774267077445984,
+    "test/nll": 0.8293606042861938,
+    "time/step": 104.22100766608492,
+    "time/finish_batch": 104.22361220815219
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 6.666666666666666e-06,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.8116917014122009,
+    "test/nll": 0.6786488890647888,
+    "time/step": 2.401772958924994,
+    "time/finish_batch": 2.4046328749973327
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 6.666666666666666e-06,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.8114601969718933,
+    "test/nll": 0.6784328818321228,
+    "time/step": 48.680009457981214,
+    "time/finish_batch": 48.68238495918922
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 1.9999999999999995e-05,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 22525,
+    "num_loss_tokens": 13778,
+    "train_mean_nll": 0.7581253051757812,
+    "test/nll": 0.6180081367492676,
+    "time/step": 15.279261666117236,
+    "time/finish_batch": 15.281615457963198
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 0.0003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 0.001,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 0.001,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 0.003,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "learning_rate": 0.003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  }
+]

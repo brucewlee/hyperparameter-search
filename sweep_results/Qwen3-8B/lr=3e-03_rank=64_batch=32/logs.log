@@ -1,0 +1,4 @@
+root:654 [INFO] Command line invocation: run_sweep_small_batch.py Qwen/Qwen3-8B
+tinker_cookbook.utils.ml_log:592 [INFO] Logging to: /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Qwen3-8B/lr=3e-03_rank=64_batch=32
+tinker.lib.public_interfaces.service_client:75 [INFO] ServiceClient initialized for session 965d5ed0-d2af-5f93-a1ad-bef4d1025147
+tinker.lib.telemetry:204 [INFO] Exception logged for session ID: 965d5ed0-d2af-5f93-a1ad-bef4d1025147

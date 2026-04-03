@@ -1,0 +1,99 @@
+[
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 21293,
+    "num_loss_tokens": 13351.0,
+    "train_mean_nll": 0.8579825162887573,
+    "test/nll": 0.721504807472229,
+    "time/step": 10.785475000040606,
+    "time/finish_batch": 10.787792750168592
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 1.9999999999999995e-06,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 21293,
+    "num_loss_tokens": 13351.0,
+    "train_mean_nll": 0.8586946129798889,
+    "test/nll": 0.72199946641922,
+    "time/step": 13.427188124973327,
+    "time/finish_batch": 13.429610999999568
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 6.666666666666666e-06,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "step": 14,
+    "epoch": 0,
+    "progress": 1.0,
+    "num_sequences": 32,
+    "num_tokens": 21293,
+    "num_loss_tokens": 13351.0,
+    "train_mean_nll": 0.7733461856842041,
+    "test/nll": 0.6383985280990601,
+    "time/step": 15.072886666981503,
+    "time/finish_batch": 15.077722667017952
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.0001,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.0003,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.0003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.001,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.001,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.003,
+    "lora_rank": 16,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  },
+  {
+    "model": "meta-llama/Llama-3.3-70B-Instruct",
+    "learning_rate": 0.003,
+    "lora_rank": 64,
+    "batch_size": 32,
+    "error": "Error code: 402 - {'detail': 'Access for korbak.c_8.tinker@proton.me_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}"
+  }
+]

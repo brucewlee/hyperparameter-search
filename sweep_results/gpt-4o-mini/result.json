@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "job_id": "ftjob-cEHy2YGDpWvio6ACS7dedx4W",
+  "status": "succeeded",
+  "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:tomek-s-collaborators:hp-default:DQKaLl3J",
+  "trained_tokens": 377849,
+  "auto_n_epochs": 1,
+  "auto_batch_size": 1,
+  "auto_lr_multiplier": 1.8
+}

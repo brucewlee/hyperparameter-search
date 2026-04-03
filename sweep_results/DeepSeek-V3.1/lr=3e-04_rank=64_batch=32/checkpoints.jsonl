@@ -1,0 +1,1 @@
+{"name": "final", "batch": 0, "epoch": 1, "state_path": "tinker://8a185204-790b-53c8-a2d1-52ce8c5f5099:train:0/weights/final", "sampler_path": "tinker://8a185204-790b-53c8-a2d1-52ce8c5f5099:train:0/sampler_weights/final"}

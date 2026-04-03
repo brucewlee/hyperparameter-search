@@ -1,0 +1,15 @@
+{
+  "model": "meta-llama/Llama-3.3-70B-Instruct",
+  "learning_rate": 0.0003333333333333334,
+  "lora_rank": 16,
+  "step": 2,
+  "epoch": 0,
+  "progress": 1.0,
+  "num_sequences": 128,
+  "num_tokens": 100373,
+  "num_loss_tokens": 54891.0,
+  "train_mean_nll": 0.650585412979126,
+  "test/nll": 0.6715673804283142,
+  "time/step": 17.45922354212962,
+  "time/finish_batch": 17.466831707861274
+}

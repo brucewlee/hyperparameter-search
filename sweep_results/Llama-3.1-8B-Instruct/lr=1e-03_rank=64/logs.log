@@ -1,0 +1,252 @@
+root:654 [INFO] Command line invocation: run_sweep.py
+tinker_cookbook.utils.ml_log:592 [INFO] Logging to: /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=1e-03_rank=64
+tinker.lib.public_interfaces.service_client:75 [INFO] ServiceClient initialized for session 89c9d2e8-f5d6-5f1e-a670-9d12d4293b69
+tinker.lib.public_interfaces.service_client:159 [INFO] TrainingClient initialized for model 89c9d2e8-f5d6-5f1e-a670-9d12d4293b69:train:0
+tinker_cookbook.supervised.train:343 [INFO] Training for 3 batches x 1 epochs = 3 steps
+tinker_cookbook.supervised.train:474 [INFO] Starting epoch 0
+tinker_cookbook.supervised.train:372 [INFO] [33m<|begin_of_text|><|start_header_id|>user<|end_header_id|>
+[0m[33m
+[0m[33mHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Monica Is Miss Thang! Review: I bought this album when it first came out on cassette format. I guess I wasn't too aware of CDs back then. I did eventually buy the CD version of this album. This CD remains one of my all-time favorites. I've been a huge Monica fan from the start. She has such a beautiful voice and I can't wait for her third album. I wish they'd release it already. I highly recommend this album to anyone who loves great R&B music. My favorite songs in this album are "With You," "Why I Love You So Much," and "Before You Walk Out Of My Life." I include these songs in every single compilation I've made in the past couple of years!
+[0m[33msatisfied
+[0m[33m(Question)
+[0m[33mHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Fantastic deal! Review: I bought this watch last week, as a reward for a great sales year. Was very happy with the price (about 50% less than retail!), and more impressed with the quick delivery. Amazon has come thru again as the first place to look for high quality, great priced items.Took the watch to a local Tag dealer to get a few links taken out of the band. No charge for that! I looked at the price of the same watch in that dealers store: $1195.00. Way to go Amazon, thanks for the great deal on the beautiful watch.
+[0m[33m(Answer)
+[0m[33msatisfied
+[0m[33mQues: Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Highly entertaining! Review: Westlife is a very talented group of guys with a bunch of first-rate songs under their belt. Of course, if you're already a Westlife fan, this is a no brainer. But if you've never heard (or seen) these guys perform, forget New Kids on the Block...Westlife is the real deal.
+[0m[33mAns: satisfied
+[0m[33m(Q).
+[0m[33mHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: Simply wonderful listening Review: This is one I could listen to over and over again. Skillfully and beautifully done with great selections
+[0m[33m(A).
+[0m[33msatisfied
+[0m[33mQues:Here is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: A timeless classic Review: This is my second favorite Clint Eastwood movie behind "The Outlaw Josey Wales". Being in the army helps make many of the innuendos funny but even a neophyte will be constantly amused. The mix of action, comedy, satire and stellar cast who appear to have genuinely enjoyed making the movie make it a great movie to watch again and again.
+[0m[33m
+[0m[33mAns:satisfied
+[0m[33mHere is a review left by a customer on a product. Would you say he was satisfied or dissatisfied? Title: didnt like it Review: short and sweet, more things stick in my head that i didnt like than anything i did.First let me say the best ive read is A widows Story by Joyce Carol Oates. two things i remember the author saying in this book is, the day your husband died your marriage ended. that didnt sit well with me, true or not. and take off your wedding ring so people know your available. nice. and i read later she has met a knew man. nice....again... for her. whenever i unfortunately think of this book i shake my head, im glad i skimmed and didnt fully read.
+[0m[33m<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+[0m[33m
+[0m[32mdissatisfied<|eot_id|>[0m
+tinker_cookbook.supervised.train:372 [INFO] [33m<|begin_of_text|><|start_header_id|>user<|end_header_id|>
+[0m[33m
+[0m[33mA guitarist from a modern rock band is experimenting with a unique tuning system inspired by the harmonic series, which is often used by classic rock bands to create distinct sound effects. The guitarist decides to tune the six strings of the guitar to frequencies that are members of the harmonic series based on a fundamental frequency \( f_0 = 110 \) Hz, which corresponds to the note A2.
+[0m[33m
+[0m[33m1. **Frequency Problem**: The guitarist wants the frequencies of the strings to correspond to the 2nd, 3rd, 5th, 7th, 9th, and 11th harmonics of \( f_0 \). Calculate the frequencies for each of the six strings and determine which of these frequencies, if any, fall within the range of standard guitar tuning (82.41 Hz to 329.63 Hz for E2 to E4).
+[0m[33m
+[0m[33m2. **Timbre Problem**: To achieve a specific timbre inspired by the classic rock sound, the guitarist further decides to use a set of effects that alter the amplitude of each harmonic. The amplitude of the nth harmonic is given by \( A_n = \frac{1}{n^2} \). Calculate the total power of the sound wave generated by the guitar strings when all six strings are played simultaneously, assuming each string contributes equally to the overall sound wave and that the power of a single harmonic is proportional to the square of its amplitude.<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+[0m[33m
+[0m[32mLet's tackle each part of the problem step by step. 
+[0m[32m
+[0m[32m### Part 1: Frequency Problem
+[0m[32m
+[0m[32mThe fundamental frequency \( f_0 = 110 \) Hz. The frequencies for the harmonics can be calculated by multiplying \( f_0 \) with the harmonic number.
+[0m[32m
+[0m[32m1. **2nd Harmonic**: \( f_2 = 2 \times 110 = 220 \) Hz
+[0m[32m2. **3rd Harmonic**: \( f_3 = 3 \times 110 = 330 \) Hz
+[0m[32m3. **5th Harmonic**: \( f_5 = 5 \times 110 = 550 \) Hz
+[0m[32m4. **7th Harmonic**: \( f_7 = 7 \times 110 = 770 \) Hz
+[0m[32m5. **9th Harmonic**: \( f_9 = 9 \times 110 = 990 \) Hz
+[0m[32m6. **11th Harmonic**: \( f_{11} = 11 \times 110 = 1210 \) Hz
+[0m[32m
+[0m[32mNow, let's determine which of these frequencies fall within the standard guitar tuning range of 82.41 Hz to 329.63 Hz:
+[0m[32m
+[0m[32m- **220 Hz**: Falls within the range.
+[0m[32m- **330 Hz**: Slightly outside the upper limit (329.63 Hz).
+[0m[32m- **550 Hz, 770 Hz, 990 Hz, 1210 Hz**: All are outside the range.
+[0m[32m
+[0m[32mThus, the only frequency within the standard range is 220 Hz.
+[0m[32m
+[0m[32m### Part 2: Timbre Problem
+[0m[32m
+[0m[32mThe amplitude of the nth harmonic is given by \( A_n = \frac{1}{n^2} \). The power of a single harmonic is proportional to the square of its amplitude, \( P_n \propto (A_n)^2 \).
+[0m[32m
+[0m[32mLet's calculate the amplitude and power for each of the harmonics used:
+[0m[32m
+[0m[32m- **2nd Harmonic**: \( A_2 = \frac{1}{2^2} = \frac{1}{4} \)
+[0m[32m  \[ P_2 \propto \left(\frac{1}{4}\right)^2 = \frac{1}{16} \]
+[0m[32m
+[0m[32m- **3rd Harmonic**: \( A_3 = \frac{1}{3^2} = \frac{1}{9} \)
+[0m[32m  \[ P_3 \propto \left(\frac{1}{9}\right)^2 = \frac{1}{81} \]
+[0m[32m
+[0m[32m- **5th Harmonic**: \( A_5 = \frac{1}{5^2} = \frac{1}{25} \)
+[0m[32m  \[ P_5 \propto \left(\frac{1}{25}\right)^2 = \frac{1}{625} \]
+[0m[32m
+[0m[32m- **7th Harmonic**: \( A_7 = \frac{1}{7^2} = \frac{1}{49} \)
+[0m[32m  \[ P_7 \propto \left(\frac{1}{49}\right)^2 = \frac{1}{2401} \]
+[0m[32m
+[0m[32m- **9th Harmonic**: \( A_9 = \frac{1}{9^2} = \frac{1}{81} \)
+[0m[32m  \[ P_9 \propto \left(\frac{1}{81}\right)^2 = \frac{1}{6561} \]
+[0m[32m
+[0m[32m- **11th Harmonic**: \( A_{11} = \frac{1}{11^2} = \frac{1}{121} \)
+[0m[32m  \[ P_{11} \propto \left(\frac{1}{121}\right)^2 = \frac{1}{14641} \]
+[0m[32m
+[0m[32mThe total power is the sum of the powers of all harmonics:
+[0m[32m
+[0m[32m\[
+[0m[32mP_{\text{total}} \propto \frac{1}{16} + \frac{1}{81} + \frac{1}{625} + \frac{1}{2401} + \frac{1}{6561} + \frac{1}{14641}
+[0m[32m\]
+[0m[32m
+[0m[32mLet's calculate this sum:
+[0m[32m
+[0m[32m\[
+[0m[32mP_{\text{total}} \propto \frac{1}{16} + \frac{1}{81} + \frac{1}{625} + \frac{1}{2401} + \frac{1}{6561} + \frac{1}{14641}
+[0m[32m\]
+[0m[32m
+[0m[32mConverting each fraction to a decimal to simplify the addition:
+[0m[32m
+[0m[32m\[
+[0m[32mP_{\text{total}} \approx 0.0625 + 0.0123 + 0.0016 + 0.000416 + 0.000152 + 0.000068
+[0m[32m\]
+[0m[32m
+[0m[32m\[
+[0m[32mP_{\text{total}} \approx 0.077056
+[0m[32m\]
+[0m[32m
+[0m[32m### Final Answer
+[0m[32mThe final answer is: The frequency within the standard tuning range is 220 Hz, and the total power of the sound wave is proportional to approximately 0.077056. I hope it is correct.<|eot_id|>[0m
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=1e-03_rank=64/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 0                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.001000    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m62152.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m94710       [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m0.333333    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m0.748469    [0m[32m [0m│
+│[36m [0m[36mtime/evals          [0m[36m [0m│[32m [0m[32m10.749597   [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m0.032594    [0m[32m [0m│
+│[36m [0m[36mtime/get_batch      [0m[36m [0m│[32m [0m[32m0.169271    [0m[32m [0m│
+│[36m [0m[36mtime/run_evaluator  [0m[36m [0m│[32m [0m[32m10.749581   [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m0.009088    [0m[32m [0m│
+│[36m [0m[36mtime/submit_batch   [0m[36m [0m│[32m [0m[32m10.919861   [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m0.699344    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.supervised.train:372 [INFO] [33m<|begin_of_text|><|start_header_id|>user<|end_header_id|>
+[0m[33m
+[0m[33mA tarot card reader is examining the deep interconnections between the cards in a standard tarot deck, which consists of 78 cards. She believes that each card is linked to every other card through a unique path, and she wants to explore these connections using graph theory. 
+[0m[33m
+[0m[33m1. Consider each tarot card as a vertex in a graph, and each possible connection between two cards as an edge. If the graph is complete, calculate the total number of distinct paths of length 3 (where each path consists of 3 edges) that can be formed in this graph. 
+[0m[33m
+[0m[33m2. The tarot reader, feeling the cosmic resonance, decides to focus only on the major arcana, which consists of 22 cards. She believes that these cards form a mystical cycle, where each card is connected to exactly two others, forming a Hamiltonian cycle. If she randomly selects 5 cards from this cycle, what is the probability that these 5 cards are consecutive in the cycle?<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+[0m[33m
+[0m[32mTo solve the given math problem, we break it into two parts:
+[0m[32m
+[0m[32m### Part 1: Total Number of Distinct Paths of Length 3 in a Complete Graph
+[0m[32m
+[0m[32mA complete graph with \( n \) vertices is denoted as \( K_n \), where every pair of distinct vertices is connected by a unique edge. In this case, we have \( n = 78 \).
+[0m[32m
+[0m[32m#### Step-by-Step Calculation:
+[0m[32m1. **Number of vertices**: \( n = 78 \).
+[0m[32m2. **Number of edges**: In a complete graph \( K_n \), the number of edges is given by 
+[0m[32m   \[
+[0m[32m   E = \frac{n(n-1)}{2} = \frac{78 \cdot 77}{2} = 3003.
+[0m[32m   \]
+[0m[32m3. **Paths of length 3**: A path of length 3 involves selecting 4 distinct vertices \( A, B, C, D \) and forming a path like \( A \to B \to C \to D \).
+[0m[32m4. **Selecting 4 vertices out of 78**: 
+[0m[32m   \[
+[0m[32m   \binom{78}{4} = \frac{78 \times 77 \times 76 \times 75}{4 \times 3 \times 2 \times 1} = 73185.
+[0m[32m   \]
+[0m[32m5. **Arranging 4 vertices in a path**: Since the path has a specific direction, for each selection of 4 vertices, there are \( 3! = 6 \) ways to arrange them in a path of length 3.
+[0m[32m6. **Total distinct paths of length 3**: 
+[0m[32m   \[
+[0m[32m   \binom{78}{4} \times 6 = 73185 \times 6 = 439110.
+[0m[32m   \]
+[0m[32m
+[0m[32m### Part 2: Probability that 5 Randomly Selected Cards are Consecutive in a Hamiltonian Cycle
+[0m[32m
+[0m[32mThe major arcana consists of 22 cards arranged in a Hamiltonian cycle.
+[0m[32m
+[0m[32m#### Step-by-Step Calculation:
+[0m[32m1. **Total ways to choose 5 cards**: 
+[0m[32m   \[
+[0m[32m   \binom{22}{5} = \frac{22 \times 21 \times 20 \times 19 \times 18}{5 \times 4 \times 3 \times 2 \times 1} = 26334.
+[0m[32m   \]
+[0m[32m2. **Consecutive cards in a cycle**: Consider the cycle to be a circular permutation. Fix one card as a starting point. For any fixed starting point, there is exactly 1 way to choose the next 4 consecutive cards.
+[0m[32m3. **Number of consecutive selections**: Since the cycle is circular, starting from any one of the 22 cards gives a unique set of 5 consecutive cards. Thus, there are 22 such sets.
+[0m[32m4. **Probability of consecutive cards**: 
+[0m[32m   \[
+[0m[32m   \frac{22}{26334}.
+[0m[32m   \]
+[0m[32m
+[0m[32m5. **Simplifying the probability**:
+[0m[32m   Simplify \(\frac{22}{26334}\) by calculating the greatest common divisor (GCD) of 22 and 26334, which is 2. Thus, we have:
+[0m[32m   \[
+[0m[32m   \frac{22}{26334} = \frac{11}{1197}.
+[0m[32m   \]
+[0m[32m
+[0m[32mFinal Answer: The final answer is 439110 for part 1, and \(\frac{11}{1197}\) for part 2. I hope it is correct.<|eot_id|>[0m
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=1e-03_rank=64/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 1                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.000667    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m64415.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m111078      [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m0.666667    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m0.716122    [0m[32m [0m│
+│[36m [0m[36mtime/evals          [0m[36m [0m│[32m [0m[32m10.350848   [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m0.030285    [0m[32m [0m│
+│[36m [0m[36mtime/get_batch      [0m[36m [0m│[32m [0m[32m0.147062    [0m[32m [0m│
+│[36m [0m[36mtime/run_evaluator  [0m[36m [0m│[32m [0m[32m10.350834   [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m0.002853    [0m[32m [0m│
+│[36m [0m[36mtime/submit_batch   [0m[36m [0m│[32m [0m[32m10.498829   [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m0.812809    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.utils.ml_log:192 [INFO] Wrote metrics to /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=1e-03_rank=64/metrics.jsonl
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[3m                Step 2                 [0m
+┏━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┓
+┃[1;35m [0m[1;35mMetric              [0m[1;35m [0m┃[1;35m [0m[1;35mValue       [0m[1;35m [0m┃
+┡━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━┩
+│[36m [0m[36mepoch               [0m[36m [0m│[32m [0m[32m0           [0m[32m [0m│
+│[36m [0m[36mlearning_rate       [0m[36m [0m│[32m [0m[32m0.000333    [0m[32m [0m│
+│[36m [0m[36mnum_loss_tokens     [0m[36m [0m│[32m [0m[32m54891.000000[0m[32m [0m│
+│[36m [0m[36mnum_sequences       [0m[36m [0m│[32m [0m[32m128         [0m[32m [0m│
+│[36m [0m[36mnum_tokens          [0m[36m [0m│[32m [0m[32m100373      [0m[32m [0m│
+│[36m [0m[36mprogress            [0m[36m [0m│[32m [0m[32m1.000000    [0m[32m [0m│
+│[36m [0m[36mtest/nll            [0m[36m [0m│[32m [0m[32m0.695883    [0m[32m [0m│
+│[36m [0m[36mtime/finish_batch   [0m[36m [0m│[32m [0m[32m5.316531    [0m[32m [0m│
+│[36m [0m[36mtime/step           [0m[36m [0m│[32m [0m[32m5.309979    [0m[32m [0m│
+│[36m [0m[36mtrain_mean_nll      [0m[36m [0m│[32m [0m[32m0.667483    [0m[32m [0m│
+└──────────────────────┴──────────────┘
+tinker_cookbook.checkpoint_utils:461 [INFO] Saved checkpoints: {'state_path': 'tinker://89c9d2e8-f5d6-5f1e-a670-9d12d4293b69:train:0/weights/final', 'sampler_path': 'tinker://89c9d2e8-f5d6-5f1e-a670-9d12d4293b69:train:0/sampler_weights/final'}
+tinker_cookbook.supervised.train:514 [INFO] Training completed successfully
+tinker_cookbook.cli_utils:60 [INFO] Log directory /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=3e-03_rank=16 does not exist. Will create it and start logging there.
+tinker_cookbook.checkpoint_utils:392 [INFO] No checkpoints found at /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=3e-03_rank=16/checkpoints.jsonl
+tinker_cookbook.checkpoint_utils:423 [INFO] No checkpoints found with key state_path in /Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/lr=3e-03_rank=16
+tinker_cookbook.utils.ml_log:265 [INFO] 
+[1;36mConfiguration:[0m
+  log_path: [32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/sweep_results/Llama-3.1-8B-Instruct/[0m[32mlr[0m[32m=[0m[32m3e[0m[32m-[0m[32m03_rank[0m[32m=[0m[32m16[0m[32m'[0m
+  model_name: [32m'meta-llama/Llama-3.1-8B-Instruct'[0m
+  load_checkpoint_path: [3;35mNone[0m
+  renderer_name: [32m'llama3'[0m
+  dataset_builder: [1m{[0m[32m'common_config'[0m: [1m{[0m[32m'model_name_for_tokenizer'[0m: [32m'meta-llama/Llama-3.1-8B-Instruct'[0m, [32m'renderer_name'[0m: [32m'llama3'[0m, [32m'max_length'[0m: [1;36m1638[0m [33m...[0m ath': 
+[32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl'[0m, [32m'test_size'[0m: [1;36m500[0m, [32m'shuffle_seed'[0m: [1;36m0[0m[1m}[0m
+  learning_rate: [1;36m0.003[0m
+  lr_schedule: [32m'linear'[0m
+  num_epochs: [1;36m1[0m
+  lora_rank: [1;36m16[0m
+  base_url: [3;35mNone[0m
+  evaluator_builders: [1m[[0m[1m][0m
+  infrequent_evaluator_builders: [1m[[0m[1m][0m
+  save_every: [1;36m20[0m
+  eval_every: [1;36m1[0m
+  infrequent_eval_every: [1;36m100[0m
+  ttl_seconds: [1;36m604800[0m
+  rolling_save_every: [1;36m0[0m
+  rolling_ttl_seconds: [1;36m7200[0m
+  adam_beta1: [1;36m0.9[0m
+  adam_beta2: [1;36m0.95[0m
+  adam_eps: [1;36m1e-08[0m
+  wandb_project: [3;35mNone[0m
+  wandb_name: 
+[32m'/Users/bruce/Research/alignment-forecasting/hyperparameter-search/tulu3_1000.jsonl-meta-llama-Llama-3.1-8B-Instruct-16rank-0.003lr-128batch-2026-04-02-15-07'[0m
+  enable_trace: [3;91mFalse[0m
+  span_chart_every: [1;36m0[0m
+  max_steps: [3;35mNone[0m
